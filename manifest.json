@@ -1,6 +1,6 @@
 {
- "version": 43,
+ "version": 44,
  "minNative": 3,
- "sha256": "5bd20aa40888b5d32691c6c978141d5d94e85bc5857ccdea93e56f7e2938dc18",
- "sig": "MEQCIAufSdZqB5Ov83lZiOZT2qHNQmJRigEeJbNGWXuMfdkvAiAbHj9Lpuq3UBZKel5Hi38rAV0JRO2nDi1dO52vkdLqxQ=="
+ "sha256": "88c73287753b98969849af01e78466bc893009e928aae99e90cc0cd2bbb077fa",
+ "sig": "MEUCIQCGI9mGYOEBBOFmabTvTzdwQluWSUu1BP8qsBwiK0FdfAIgQ5YMohd75SKan2PzIPZ2BUntcoz/tdlLXntKDiQ3XAc="
 }
